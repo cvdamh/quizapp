@@ -1,0 +1,5 @@
+MCQ|3+5 kaç eder?|B|A) 6;B) 8;C) 7;D) 9
+TF|Java bir OOP dilidir.|True
+MCQ|Java’da kalıtım keyword hangisi?|C|A) new;B) import;C) extends;D) static
+TF|Constructor’ın dönüş tipi olur.|False
+MCQ|Java’da liste için en çok kullanılan yapı?|A|A) ArrayList;B) Map;C) Thread;D) Stack
